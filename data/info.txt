@@ -1,0 +1,4 @@
+Informations sur l'environnement de travail
+Nom : Saifou-Addine
+Répertoire du projet : /Users/saifoudjenad/data-engineer-roadmap/00-setup
+Version de Python : 3.13.7
